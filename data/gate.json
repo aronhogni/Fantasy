@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T21:53:33.608Z",
- "run": "daily",
+ "updated": "2026-12-12T03:01:39.432Z",
+ "run": "fast",
  "ok": true,
  "n_problems": 0,
  "problems_text": "",
@@ -8,5 +8,5 @@
  "last_refusal_run": null,
  "last_refusal_text": null,
  "last_pass_daily_at": "2026-12-11T21:53:33.608Z",
- "last_pass_fast_at": "2026-12-11T11:42:03.879Z"
+ "last_pass_fast_at": "2026-12-12T03:01:39.432Z"
 }
